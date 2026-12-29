@@ -32,7 +32,7 @@
 <div align="center">
 
 <!-- HERO SECTION: SAND BEIGE + ESPRESSO + SAGE GREEN -->
-<img src="assets/hero/hero-command-center.svg" alt="Rahul Hasalkar - AI &amp; Full-Stack Developer Portfolio" width="100%" />
+<img src="assets/hero/hero-command-center.svg?v=85e9211" alt="Rahul Hasalkar - AI &amp; Full-Stack Developer Portfolio" width="100%" />
 
 </div>
 
