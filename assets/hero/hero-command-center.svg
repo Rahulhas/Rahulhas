@@ -1,132 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 500" width="100%" height="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 500" width="1080" height="500" role="img" aria-labelledby="title desc">
+  <title id="title">Rahul Hasalkar portfolio hero</title>
+  <desc id="desc">AI and Full-Stack Developer profile with a developer portrait and code interface.</desc>
   <defs>
-    <!-- Background Gradient: Sand Beige Palette -->
-    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FBF7F2" />
-      <stop offset="50%" stop-color="#F4EFE6" />
-      <stop offset="100%" stop-color="#EFE8DD" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf8f3"/>
+      <stop offset="1" stop-color="#eee6da"/>
     </linearGradient>
-
-    <!-- Warm Card Fill -->
-    <linearGradient id="quoteCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAF6F0" />
-      <stop offset="100%" stop-color="#EBE3D7" />
+    <linearGradient id="portraitBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe8d8"/>
+      <stop offset="1" stop-color="#b9c9b0"/>
     </linearGradient>
-
-    <!-- Dark Espresso for Code Box -->
-    <linearGradient id="codeBoxBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#281E17" />
-      <stop offset="100%" stop-color="#1E1611" />
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#354f44"/>
+      <stop offset="1" stop-color="#1f3029"/>
     </linearGradient>
-
-    <!-- Grid Pattern -->
-    <pattern id="heroGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#7A9A6D" fill-opacity="0.12" />
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#6D5545" stroke-width="0.5" stroke-opacity="0.04" />
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#7a9a6d" fill-opacity=".14"/>
+      <path d="M28 0H0V28" fill="none" stroke="#6d5545" stroke-width=".5" stroke-opacity=".05"/>
     </pattern>
-
-    <!-- Clip Path for Avatar -->
-    <clipPath id="avatarClip">
-      <rect x="15" y="15" width="220" height="220" rx="16" />
-    </clipPath>
-
-    <style>
-      .blink-dot {
-        animation: blink 2.2s infinite ease-in-out;
-      }
-      @keyframes blink {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-    </style>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect width="1080" height="500" rx="18" fill="url(#heroBg)" />
-  <rect width="1080" height="500" rx="18" fill="url(#heroGrid)" />
+  <rect width="1080" height="500" rx="18" fill="url(#bg)"/>
+  <rect width="1080" height="500" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1078" height="498" rx="17" fill="none" stroke="#d8cebd" stroke-width="1.2"/>
 
-  <!-- Outer Border -->
-  <rect x="1" y="1" width="1078" height="498" rx="17" fill="none" stroke="#D8CEBD" stroke-width="1.2" />
-
-  <!-- Top Window Header: Espresso Brown -->
-  <rect x="0" y="0" width="1080" height="38" rx="18" fill="#261E18" />
-  <rect x="0" y="24" width="1080" height="14" fill="#261E18" />
-  <g transform="translate(24, 13)">
-    <circle cx="6" cy="6" r="4.5" fill="#E26D5C" />
-    <circle cx="22" cy="6" r="4.5" fill="#E8B04C" />
-    <circle cx="38" cy="6" r="4.5" fill="#7A9A6D" />
-    <text x="60" y="10" fill="#E9E0D4" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">RAHUL.DEV / PORTFOLIO</text>
-    <text x="1030" y="10" text-anchor="end" fill="#B3CBB0" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1">TURNING IDEAS INTO IMPACT 🌱</text>
+  <rect width="1080" height="38" rx="18" fill="#261e18"/>
+  <rect y="24" width="1080" height="14" fill="#261e18"/>
+  <g transform="translate(24 13)">
+    <circle cx="6" cy="6" r="4.5" fill="#e26d5c"/>
+    <circle cx="22" cy="6" r="4.5" fill="#e8b04c"/>
+    <circle cx="38" cy="6" r="4.5" fill="#7a9a6d"/>
+    <text x="60" y="10" fill="#e9e0d4" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5">RAHUL.DEV / PORTFOLIO</text>
+    <text x="1030" y="10" text-anchor="end" fill="#b3cbb0" font-family="monospace" font-size="10" letter-spacing="1">TURNING IDEAS INTO IMPACT</text>
   </g>
-  <line x1="0" y1="38" x2="1080" y2="38" stroke="#3D3027" stroke-width="1" />
+  <line x1="0" y1="38" x2="1080" y2="38" stroke="#3d3027"/>
 
-  <!-- LEFT COLUMN: Identity & Bio -->
-  <g transform="translate(48, 62)">
-    <text x="0" y="18" fill="#7A685A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600">Hi, I'm</text>
+  <g transform="translate(48 62)">
+    <text y="18" fill="#7a685a" font-family="sans-serif" font-size="16" font-weight="600">Hi, I'm</text>
+    <text y="64" fill="#231a14" font-family="sans-serif" font-size="44" font-weight="800">Rahul Hasalkar</text>
+    <text y="94" fill="#5f8050" font-family="monospace" font-size="18" font-weight="700" letter-spacing=".5">AI + Full-Stack Developer</text>
+    <text y="122" fill="#5e4e42" font-family="sans-serif" font-size="14" font-weight="500">Turning ideas into intelligent products with AI &amp; Full-Stack Development</text>
 
-    <!-- Name -->
-    <text x="0" y="64" fill="#231A14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">Rahul Hasalkar</text>
-
-    <!-- Role -->
-    <text x="0" y="94" fill="#5F8050" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" letter-spacing="0.5">AI + Full-Stack Developer</text>
-
-    <!-- Tagline -->
-    <text x="0" y="122" fill="#5E4E42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500">Turning ideas into intelligent products with AI &amp; Full-Stack Development</text>
-
-    <!-- Quote Box -->
-    <g transform="translate(0, 142)">
-      <rect width="560" height="64" rx="10" fill="url(#quoteCard)" stroke="#D8CEBF" stroke-width="1" />
-      <text x="20" y="28" fill="#3D3025" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">"I enjoy building solutions that combine technology, creativity,</text>
-      <text x="20" y="48" fill="#3D3025" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">and real-world impact through experimentation."</text>
+    <g transform="translate(0 142)">
+      <rect width="560" height="64" rx="10" fill="#faf6f0" stroke="#d8cebf"/>
+      <text x="20" y="28" fill="#3d3025" font-family="sans-serif" font-size="13.5" font-weight="500">"I enjoy building solutions that combine technology, creativity,</text>
+      <text x="20" y="48" fill="#3d3025" font-family="sans-serif" font-size="13.5" font-weight="500">and real-world impact through experimentation."</text>
     </g>
 
-    <!-- Skill Tags -->
-    <g transform="translate(0, 224)">
-      <!-- Tag 1: AI/ML -->
-      <rect x="0" y="0" width="85" height="28" rx="6" fill="#E4EDE0" stroke="#88A57B" stroke-width="0.8" />
-      <text x="42.5" y="18" text-anchor="middle" fill="#354D2E" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">AI / ML</text>
-
-      <!-- Tag 2: Web Dev -->
-      <rect x="98" y="0" width="105" height="28" rx="6" fill="#E4EDE0" stroke="#88A57B" stroke-width="0.8" />
-      <text x="150.5" y="18" text-anchor="middle" fill="#354D2E" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">Web Dev</text>
-
-      <!-- Tag 3: Problem Solver -->
-      <rect x="216" y="0" width="145" height="28" rx="6" fill="#E4EDE0" stroke="#88A57B" stroke-width="0.8" />
-      <text x="288.5" y="18" text-anchor="middle" fill="#354D2E" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">Problem Solver</text>
+    <g transform="translate(0 224)">
+      <rect width="85" height="28" rx="6" fill="#e4ede0" stroke="#88a57b"/>
+      <text x="42.5" y="18" text-anchor="middle" fill="#354d2e" font-family="monospace" font-size="11" font-weight="700">AI / ML</text>
+      <rect x="98" width="105" height="28" rx="6" fill="#e4ede0" stroke="#88a57b"/>
+      <text x="150.5" y="18" text-anchor="middle" fill="#354d2e" font-family="monospace" font-size="11" font-weight="700">Web Dev</text>
+      <rect x="216" width="145" height="28" rx="6" fill="#e4ede0" stroke="#88a57b"/>
+      <text x="288.5" y="18" text-anchor="middle" fill="#354d2e" font-family="monospace" font-size="11" font-weight="700">Problem Solver</text>
     </g>
 
-    <!-- Status Line (Properly Aligned) -->
-    <g transform="translate(0, 276)">
-      <polygon points="0,4 0,14 10,9" fill="#5F8050" />
-      <text x="18" y="12" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">
-        <tspan fill="#4B663F">Open to opportunities</tspan>
-        <tspan dx="14" dy="0" fill="#79B464" class="blink-dot" font-size="11">●</tspan>
-        <tspan dx="4" dy="0" fill="#5F8050" font-size="11" font-weight="600">ONLINE</tspan>
-      </text>
+    <g transform="translate(0 276)">
+      <polygon points="0,4 0,14 10,9" fill="#5f8050"/>
+      <text x="18" y="12" fill="#4b663f" font-family="monospace" font-size="12" font-weight="700">Open to opportunities</text>
+      <circle cx="165" cy="8" r="4" fill="#79b464"/>
+      <text x="177" y="12" fill="#5f8050" font-family="monospace" font-size="11" font-weight="600">ONLINE</text>
     </g>
 
-    <!-- Links / Action Buttons (Properly Sized & Spaced) -->
-    <g transform="translate(0, 312)">
-      <!-- GitHub Button -->
-      <rect x="0" y="0" width="196" height="34" rx="7" fill="#261E18" stroke="#4A3B30" stroke-width="1" />
-      <circle cx="18" cy="17" r="4" fill="#7A9A6D" />
-      <text x="30" y="21" fill="#F6F1EA" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">github/Rahulhas</text>
-
-      <!-- LinkedIn Button -->
-      <rect x="208" y="0" width="214" height="34" rx="7" fill="#261E18" stroke="#4A3B30" stroke-width="1" />
-      <text x="16" y="21" fill="#88A57B" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800">in</text>
-      <text x="36" y="21" fill="#F6F1EA" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">linkedin/in/rahulhasalkar</text>
-
-      <!-- Subtitle -->
-      <text x="436" y="21" fill="#7A685A" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="0.5">&gt; AWAITING_INTERACTION_</text>
+    <g transform="translate(0 312)">
+      <rect width="196" height="34" rx="7" fill="#261e18" stroke="#4a3b30"/>
+      <circle cx="18" cy="17" r="4" fill="#7a9a6d"/>
+      <text x="30" y="21" fill="#f6f1ea" font-family="monospace" font-size="11.5" font-weight="600">github/Rahulhas</text>
+      <rect x="208" width="214" height="34" rx="7" fill="#261e18" stroke="#4a3b30"/>
+      <text x="224" y="21" fill="#88a57b" font-family="sans-serif" font-size="12" font-weight="800">in</text>
+      <text x="244" y="21" fill="#f6f1ea" font-family="monospace" font-size="11" font-weight="600">linkedin/in/rahulhasalkar</text>
+      <text x="436" y="21" fill="#7a685a" font-family="monospace" font-size="10.5" letter-spacing=".5">&gt; AWAITING_INTERACTION</text>
     </g>
   </g>
 
-  <!-- RIGHT COLUMN: Avatar & Code Snippet (unchanged) -->
-  <!-- 2.5D Developer Avatar Container Frame -->
-  <g transform="translate(735, 60)">
-    <!-- Frame background -->
-    <rect width="250" height="250" rx="20" fill="#E8DFD2" stroke="#7A9A6D" stroke-width="1.8" />
+  <g transform="translate(735 60)">
+    <rect width="250" height="250" rx="20" fill="url(#portraitBg)" stroke="#7a9a6d" stroke-width="1.8"/>
+    <path d="M48 250c5-62 31-82 77-82s72 20 77 82z" fill="url(#jacket)"/>
+    <path d="M102 168h46v33c-9 15-37 15-46 0z" fill="#b87853"/>
+    <ellipse cx="125" cy="112" rx="58" ry="70" fill="#c98a64"/>
+    <path d="M67 110c0-58 20-82 63-82 38 0 58 29 54 68-15-16-26-27-43-38-11 22-42 38-74 52z" fill="#202a27"/>
+    <path d="M69 101c-5 42 1 75 27 99-41-10-54-47-45-82 4-14 9-20 18-17z" fill="#202a27"/>
+    <path d="M181 101c5 42-1 75-27 99 41-10 54-47 45-82-4-14-9-20-18-17z" fill="#202a27"/>
+    <ellipse cx="103" cy="116" rx="5" ry="4" fill="#202a27"/>
+    <ellipse cx="147" cy="116" rx="5" ry="4" fill="#202a27"/>
+    <path d="M113 142c7 5 17 5 24 0" fill="none" stroke="#9a5a43" stroke-width="3" stroke-linecap="round"/>
+    <path d="M99 154c15 14 38 14 52 0-3 22-43 25-52 0z" fill="#fff9f2"/>
+    <path d="M98 153c17 8 37 8 54 0" fill="none" stroke="#202a27" stroke-width="5" stroke-linecap="round"/>
+    <path d="M87 94c10-7 21-8 31-5M130 89c10-3 21-1 30 5" fill="none" stroke="#202a27" stroke-width="4" stroke-linecap="round"/>
+    <path d="M125 119l-6 15h12" fill="none" stroke="#9a5a43" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M86 183l39 67h-77z" fill="#263a32"/>
+    <path d="M164 183l-39 67h77z" fill="#263a32"/>
+    <path d="M125 250v-49" stroke="#79a0a0" stroke-width="3"/>
+    <circle cx="125" cy="204" r="8" fill="#263a32" stroke="#79a0a0" stroke-width="2"/>
+    <circle cx="125" cy="204" r="2.5" fill="#a8c39d"/>
 
-    <!-- Avatar Image Placeholder (replace href with your base64) -->
-    <image href="data:image/jpeg;base64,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
+    <g font-family="monospace" font-size="8" fill="#cfe0ef">
+      <rect x="-32" y="18" width="76" height="62" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <circle cx="-18" cy="32" r="3" fill="#e26d5c"/>
+      <circle cx="-9" cy="32" r="3" fill="#e8b04c"/>
+      <circle cx="0" cy="32" r="3" fill="#7a9a6d"/>
+      <path d="M-18 48h48M-18 57h37M-18 66h42" stroke="#82a9c0" stroke-width="2"/>
+      <rect x="206" y="4" width="76" height="62" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <text x="218" y="20" fill="#a8c39d" font-weight="700">MODEL</text>
+      <path d="M218 30h50M218 39h38M218 48h44" stroke="#82a9c0" stroke-width="2"/>
+      <rect x="-42" y="92" width="72" height="46" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <text x="-30" y="108">DATA</text>
+      <path d="M-30 117h18v12h-18zM-8 123h26v6h-26z" fill="#7a9a6d" opacity=".8"/>
+      <rect x="220" y="92" width="62" height="46" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <text x="232" y="108">API</text>
+      <path d="M232 119l10-9 10 6 12-10" fill="none" stroke="#88a57b" stroke-width="3"/>
+      <rect x="-20" y="222" width="92" height="52" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <text x="-8" y="238" fill="#a8c39d" font-weight="700">REACT / JS</text>
+      <path d="M-8 248h68M-8 258h52" stroke="#82a9c0" stroke-width="2"/>
+      <rect x="178" y="222" width="104" height="52" rx="8" fill="#21313d" stroke="#82a9c0" stroke-opacity=".8"/>
+      <text x="190" y="238" fill="#a8c39d" font-weight="700">PYTHON / AI</text>
+      <path d="M190 248h80M190 258h61" stroke="#82a9c0" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
